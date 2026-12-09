@@ -64,7 +64,9 @@ skill names a path on any particular computer.
    a reaction beat over static hands, tone matching the line (no giddy crypto-ad faces under a cautious sentence).
    **Action clips land on their word**: when a clip holds one action (a blink, a plug pulled, a stamp), find its frame with
    a 10 fps tile (`ffmpeg -ss A -t 2 -vf "fps=10,crop=...,tile=6x4"`) and set the cuts.json in-point so the action hits the
-   spoken word (Who Blinked v6: eye closes on "blinked?" = in-point 1.72 s). **Moving beats over stills**: once the user
+   spoken word (Who Blinked v6: eye closes on "blinked?" = in-point 1.72 s). Verify it in EACH narrator's final with a
+   15 fps tile across the word (`ffmpeg -ss W-0.3 -t 1 -vf "fps=15,crop=...,tile=15x1"`): one frame at word+0.25 s showed
+   Andy's eye open and looked like a miss, but the 0.3 s blink had landed 0.1-0.2 s in. Short actions need the tile, not a sample. **Moving beats over stills**: once the user
    offers more footage, turn the photo-backed dark beats into clips (eye blink, flames, smoke, glowing year) and keep their
    overlays; a still stays only where no clip says the line better (the forked road for "split").
    **Chip position per shot**: `Chip y` must clear the clip's subject (a face, the hero object, a sign); default 700 sat
