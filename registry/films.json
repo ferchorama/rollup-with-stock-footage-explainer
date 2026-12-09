@@ -1,0 +1,66 @@
+[
+  {
+    "title": "481 Secrets",
+    "date": "2026-12-08",
+    "accent": "#E5484D",
+    "object": "confidential document",
+    "hook": "headline over one stock clip",
+    "closer": "black card question",
+    "stock_ids": [
+      164603,
+      72883,
+      215751,
+      46284,
+      336224,
+      106481,
+      13691,
+      385163,
+      31325,
+      8686,
+      254922
+    ]
+  },
+  {
+    "title": "The Challenger",
+    "accent": "#26A17B",
+    "object": "two coins: champion and challenger (real X avatars)",
+    "hook": "headline builds word by word over one chess clip (kings)",
+    "closer": "split card: two real people, issues / puts to work",
+    "stock_ids": [
+      32386,
+      130584,
+      349088,
+      28659,
+      50622,
+      198980,
+      175,
+      22512
+    ]
+  },
+  {
+    "title": "Who Blinked",
+    "accent": "#FF5A1F",
+    "object": "smoke alarm (drawn): the Fed as the alarm, LED + beep rings",
+    "hook": "Trump avatar -> email -> Fed seal over one White House clip (Envato)",
+    "closer": "calendar date then the same alarm blinking",
+    "stock_ids": [
+      186124,
+      8577,
+      112403,
+      206315
+    ],
+    "envato": [
+      "the-white-house-in-washington-dc-usa",
+      "realistic-3d-smoke-detector-alarming-to-smoke",
+      "unemployed-man-in-suit-holding-a-looking-for-work",
+      "shocked-young-woman-with-red-hair-reading-a-long-r",
+      "hands-holding-bitcoin-with-money-and-calculator",
+      "close-up-of-woman-s-eye-blinking-with-makeup",
+      "abstract-shot-of-yellow-and-white-flames",
+      "vertical-glowing-2027-text-animation-for-new-year",
+      "swirling-white-smoke-on-black-background",
+      "woman-carries-belongings-in-box-through-office",
+      "cars-driving-along-rural-highway-aerial-shot"
+    ]
+  }
+]

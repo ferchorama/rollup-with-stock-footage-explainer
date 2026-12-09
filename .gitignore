@@ -1,0 +1,15 @@
+# per-film media never lives in the skill
+template/remotion/public/stock/*
+!template/remotion/public/stock/.gitkeep
+template/remotion/public/vo.mp3
+node_modules/
+out/
+renders/
+*.mp4
+*.mov
+# secrets
+.env
+*.key
+# python
+__pycache__/
+*.pyc
